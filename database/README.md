@@ -1,12 +1,14 @@
 # Database
 
+See [setup and verification](CAPSTONE_SETUP.md) for the deployed schema, API checks and project workflow.
+
 ## Purpose
 
 The `database/` directory manages the **Supabase PostgreSQL** schema, extensions (`pgvector`), Row-Level Security (RLS) policies, functions, triggers, views, indexes, and seed data for Capstone Coach.
 
 ## Authoritative Source
 
-**`migrations/` is the single authoritative source of database schema changes.** All changes must be added as ordered migration files (preserving existing files such as `001_capstone_foundation.sql`).
+**`migrations/` is the single authoritative source of database schema changes.** All changes must be added as ordered migration files.
 
 ## Supporting Directories
 
